@@ -16,7 +16,7 @@ Welcome to EJDB CLI v1.0.29
 ejdb> 
 ```
 
-This is javascript interpreter with `db` & `EJDB` objects in the current context, so run: `db <ENTER>`
+This is javascript interpreter with `db` & `EJDB` objects in the current context, to describe it just type: `db <ENTER>`
 
 ```
 ejdb> db
