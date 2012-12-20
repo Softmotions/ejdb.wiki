@@ -7,6 +7,11 @@ npm install ejdb
 ### Running
 
 ```
+ejdb [--no-colors] [--quiet]
+```
+
+```
+$ ejdb
 Welcome to EJDB CLI v1.0.29
 ejdb> 
 ```
@@ -132,7 +137,6 @@ ejdb> db.close();
 undefined
 ejdb> Bye!
 ```
-
 
 
 
