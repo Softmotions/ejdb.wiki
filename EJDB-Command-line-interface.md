@@ -2,7 +2,7 @@
 
 ### Installation
 ```
-npm install ejdb 
+npm install -g ejdb 
 ```
 ### Running
 
@@ -137,7 +137,6 @@ ejdb> db.close();
 undefined
 ejdb> Bye!
 ```
-
 
 
 
