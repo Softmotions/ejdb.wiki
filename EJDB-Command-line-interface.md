@@ -16,7 +16,7 @@ Welcome to EJDB CLI v1.0.29
 ejdb> 
 ```
 
-This is javascript interpreter with `db` & `EJDB` objects in the current context, to describe it just type: `db <ENTER>`
+This is javascript interpreter with `db` and `EJDB` objects in the current context, to describe it just type: `db <ENTER>`
 
 ```
 ejdb> db
@@ -32,7 +32,7 @@ ejdb> db.open('mydb');
 { file: '/home/adam/mydb', collections: [] }
 ```
 
-It database is opened we have more methods to operate:
+For opened database we have more methods to operate:
 ```
 ejdb> db
 { close: [Function] Close database,
