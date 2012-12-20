@@ -107,7 +107,8 @@ Found 3 records
 { _id: '50d2f3037075995500000002',
   foo: 'bar3' }
 ```
-We can do more with cursor:
+We can do more with cursor saved in previous step:
+```
 ejdb> cursor
 { pos: 0,
   length: 3,
@@ -124,6 +125,13 @@ foobar2
 foobar3
 undefined
 ejdb> 
+```
+Finish this little demo:
+```
+ejdb> db.close();
+undefined
+ejdb> Bye!
+```
 
 
 
