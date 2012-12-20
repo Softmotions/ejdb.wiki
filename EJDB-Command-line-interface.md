@@ -32,7 +32,7 @@ ejdb> db.open('mydb');
 { file: '/home/adam/mydb', collections: [] }
 ```
 
-Now we have more methods to operate with db:
+It database is opened we have more methods to operate:
 ```
 ejdb> db
 { close: [Function] Close database,
