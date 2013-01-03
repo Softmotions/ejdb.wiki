@@ -18,7 +18,7 @@ options:
 
 ```
 $ ejdb
-Welcome to EJDB CLI v1.0.29
+Welcome to EJDB CLI v1.0.39
 ejdb> 
 ```
 
@@ -143,6 +143,5 @@ ejdb> db.close();
 undefined
 ejdb> Bye!
 ```
-
 
 
