@@ -7,7 +7,13 @@ npm install -g ejdb
 ### Running
 
 ```
-ejdb [--no-colors] [--quiet]
+EJDB CLI v1.0.39
+usage: ejdb [options] [dbfile]
+options:
+	-h --help	show this help tip
+	-n --no-colors	do not use colored output
+	-q --quiet	run in quiet output mode
+	-c --cmd	run specified javascript command
 ```
 
 ```
