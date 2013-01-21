@@ -1,1 +1,1 @@
-TODO see #43
+TODO see [#43](https://github.com/Softmotions/ejdb/issues/43)
