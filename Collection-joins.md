@@ -1,4 +1,4 @@
-[#43](https://github.com/Softmotions/ejdb/issues/43)
+[Ticket #43](https://github.com/Softmotions/ejdb/issues/43)
 
 Spec
 ---------------
