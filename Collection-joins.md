@@ -5,7 +5,7 @@ Spec
 Joins can be specified in query within `$do` clause:
 
 ```
-{..., $do : {'fpath' : {$join : 'collectionname'}} }
+{..., '$do' : {<fpath> : {'$join' : <collectionname>}} }
 ```
 
 Where `fpath` value points to OIDs of objects stored in `collectionname`. 
