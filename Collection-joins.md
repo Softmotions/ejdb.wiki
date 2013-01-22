@@ -12,7 +12,7 @@ Where `fpath` value points to OIDs of objects stored in `collectionname`.
 Its value can be OID, string representation of OID or array of OIDs.
 On query execution `fpath` value will be replaced by joined objects from `collectionname`.
 
-Simple showcase
+Simple joins showcase
 ----------------
 Based on trivial `rent a car` sample data model
 
