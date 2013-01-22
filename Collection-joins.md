@@ -106,7 +106,7 @@ Found 3 records
 
 **We have top cars monthly rating**  
 ```
-ejdb> var topcars = {month: 'Jun', cars: ['50fe0a9935cf1e0300000002', '50fe0a9935cf1e0300000000']}; 
+ejdb> var topcars = {month: 'June', cars: ['50fe0a9935cf1e0300000002', '50fe0a9935cf1e0300000000']}; 
 undefined
 ejdb> db.save('topcars', topcars);
 [ { month: 'Jun',
