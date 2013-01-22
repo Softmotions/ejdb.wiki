@@ -117,12 +117,12 @@ ejdb> db.save('topcars', topcars);
 ejdb>
 ```
 
-**Fetch `Jun` top cars rating with array joined with cars**
+**Fetch `June` top cars rating with array field joined with cars**
 ```
-ejdb> db.find('topcars', {month: 'Jun', $do: {'cars': {$join: 'cars'}}});
+ejdb> db.find('topcars', {month: 'June', $do: {'cars': {$join: 'cars'}}});
 Found 1 records
 { _id: '50fe106b35cf1e0300000006',
-  month: 'Jun',
+  month: 'June',
   cars: 
    [ { _id: '50fe0a9935cf1e0300000002',
        model: 'Toyota Camry',
@@ -131,6 +131,5 @@ Found 1 records
        model: 'Honda Accord',
        year: 2005 } ] }
 ```
-
 
 
