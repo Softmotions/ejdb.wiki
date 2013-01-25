@@ -2,7 +2,7 @@
 
 Spec
 ---------------
-Joins can be specified in query within `$do` clause:
+Joins can be specified in query within the `$do` clause:
 
 ```
 {..., '$do' : {<fpath> : {'$join' : <collectionname>}, <fpath2> : {'$join' : ...}} }
