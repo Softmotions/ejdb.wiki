@@ -14,7 +14,7 @@ sudo apt-get update
 sudo apt-get install libtcejdb9 libtcejdb9-dev libtcejdb9-dbg
 ```
 
-In order to install [EJDB CLI](https://github.com/Softmotions/ejdb/wiki/EJDB-Command-line-interface) or
+In order to use [EJDB CLI](https://github.com/Softmotions/ejdb/wiki/EJDB-Command-line-interface) or
 [EJDB NodeJS binding](https://github.com/Softmotions/ejdb#nodejs-binding) you still have to install the `nodejs` and `npm` (https://launchpad.net/~chris-lea/+archive/node.js/)
 ```
 npm install -g ejdb
