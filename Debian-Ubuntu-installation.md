@@ -1,0 +1,30 @@
+**EJDB C library** can be installed as debian packages
+
+**Packages:**
+```
+libtcejdb9 - Embedded JSON Database engine [runtime]
+libtcejdb9-dbg - Embedded JSON Database engine [runtime]
+libtcejdb9-dev - Embedded JSON Database engine [development]
+```
+
+**Ubuntu installation:**
+```
+sudo add-apt-repository ppa:adamansky/ejdb
+sudo apt-get update
+sudo apt-get install libtcejdb9 libtcejdb9-dev libtcejdb9-dbg
+```
+
+In order to install [EJDB CLI](https://github.com/Softmotions/ejdb/wiki/EJDB-Command-line-interface) or
+[EJDB NodeJS binding](https://github.com/Softmotions/ejdb#nodejs-binding) you will still need install the`nodejs` and `npm` (https://launchpad.net/~chris-lea/+archive/node.js/)
+```
+npm install -g ejdb
+```
+
+You can build custom debian packages for your debian based system by invoking 
+```
+make deb-packages
+or
+make deb-source-packages
+```
+
+
