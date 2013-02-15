@@ -5,7 +5,6 @@
 libtcejdb9 - Embedded JSON Database engine [runtime]
 libtcejdb9-dbg - Embedded JSON Database engine [runtime]
 libtcejdb9-dev - Embedded JSON Database engine [development]
-
 python3-ejdb - EJDB Python3 binding
 ```
 
