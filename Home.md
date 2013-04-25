@@ -1,5 +1,6 @@
 * [Main README](https://github.com/Softmotions/ejdb/blob/master/README.md)
 * [EJDB Command line interface](https://github.com/Softmotions/ejdb/wiki/EJDB-Command-line-interface)
+* [Windows installation](https://github.com/Softmotions/ejdb/blob/master/tcejdb/WIN32.md)
 * [Debian/Ubuntu installation](https://github.com/Softmotions/ejdb/wiki/Debian-Ubuntu-installation)
 * [Collection joins](https://github.com/Softmotions/ejdb/wiki/Collection-joins)
 * [Python3 binding](https://github.com/Softmotions/ejdb/blob/master/pyejdb/README.md)
