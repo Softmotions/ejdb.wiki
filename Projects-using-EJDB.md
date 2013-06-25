@@ -5,5 +5,6 @@
 
 ### Other projects
 
-* Softmotions developer tasks management platform
+* [EJDB adapter](https://github.com/modella/ejdb) for [modella](https://github.com/modella/modella) framework
 * [github-notify (Send emails when new GitHub Issues are created for a repo)](https://github.com/radekstepan/github-notify)
+* Softmotions developer tasks management platform
