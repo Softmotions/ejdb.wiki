@@ -16,6 +16,28 @@ sudo apt-get update
 sudo apt-get install libtcejdb9 libtcejdb9-dev libtcejdb9-dbg
 ```
 
+**NOTE**
+
+I publish binary `.deb` packages only for Ubuntu **Quantal**. 
+But you can fix it for `raring`:
+
+```
+sudo nano /etc/apt/sources.list.d/adamansky-ejdb-quantal.list
+```
+
+Then replace all `raring` entries by the `quantal`:
+```
+deb http://ppa.launchpad.net/adamansky/ejdb/ubuntu quantal main
+deb-src http://ppa.launchpad.net/adamansky/ejdb/ubuntu quantal main
+```
+
+then:
+```
+sudo apt-get update 
+sudo apt-get install libtcejdb9-dev
+```
+
+### EJDB CLI
 In order to use [EJDB CLI](https://github.com/Softmotions/ejdb/wiki/EJDB-Command-line-interface) or
 [EJDB NodeJS binding](https://github.com/Softmotions/ejdb#nodejs-binding) you still have to install the `nodejs` and `npm` (https://launchpad.net/~chris-lea/+archive/node.js/)
 ```
