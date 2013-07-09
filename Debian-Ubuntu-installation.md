@@ -25,7 +25,7 @@ But you can fix it for `raring`:
 sudo nano /etc/apt/sources.list.d/adamansky-ejdb-quantal.list
 ```
 
-Then replace all `raring` => `quantal`:
+Then replace all `quantal` => `raring`:
 ```
 deb http://ppa.launchpad.net/adamansky/ejdb/ubuntu quantal main
 deb-src http://ppa.launchpad.net/adamansky/ejdb/ubuntu quantal main
