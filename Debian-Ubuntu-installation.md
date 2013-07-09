@@ -37,16 +37,17 @@ sudo apt-get update
 sudo apt-get install libtcejdb9-dev
 ```
 
-### EJDB CLI
-In order to use [EJDB CLI](https://github.com/Softmotions/ejdb/wiki/EJDB-Command-line-interface) or
-[EJDB NodeJS binding](https://github.com/Softmotions/ejdb#nodejs-binding) you still have to install the `nodejs` and `npm` (https://launchpad.net/~chris-lea/+archive/node.js/)
-```
-npm install -g ejdb
-```
-
+### Your own debian packages
 You can build custom debian packages for your debian based system by invoking 
 ```
 make deb-packages
 or
 make deb-source-packages
+```
+
+### EJDB CLI
+In order to use [EJDB CLI](https://github.com/Softmotions/ejdb/wiki/EJDB-Command-line-interface) or
+[EJDB NodeJS binding](https://github.com/Softmotions/ejdb#nodejs-binding) you still have to install the `nodejs` and `npm` (https://launchpad.net/~chris-lea/+archive/node.js/)
+```
+npm install -g ejdb
 ```
