@@ -27,8 +27,8 @@ sudo nano /etc/apt/sources.list.d/adamansky-ejdb-quantal.list
 
 Then replace all `quantal` => `raring`:
 ```
-deb http://ppa.launchpad.net/adamansky/ejdb/ubuntu quantal main
-deb-src http://ppa.launchpad.net/adamansky/ejdb/ubuntu quantal main
+deb http://ppa.launchpad.net/adamansky/ejdb/ubuntu raring main
+deb-src http://ppa.launchpad.net/adamansky/ejdb/ubuntu raring main
 ```
 
 then:
