@@ -3,5 +3,3 @@
 * [Windows installation](https://github.com/Softmotions/ejdb/blob/master/tcejdb/WIN32.md)
 * [Debian/Ubuntu installation](https://github.com/Softmotions/ejdb/wiki/Debian-Ubuntu-installation)
 * [Collection joins](https://github.com/Softmotions/ejdb/wiki/Collection-joins)
-* [Python3 binding](https://github.com/Softmotions/ejdb/blob/master/pyejdb/README.md)
-* [Lua binding](https://github.com/Softmotions/ejdb/blob/master/luaejdb/README.md)
