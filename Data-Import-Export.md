@@ -94,7 +94,7 @@ The following EJDB bindings implement the `ejdbcommand()` API method:
  * **[Python](https://github.com/Softmotions/ejdb/tree/master/pyejdb)**
  * **[NodeJS](https://github.com/Softmotions/ejdb/tree/master/node)**
  * **[C#](https://github.com/Softmotions/ejdb/tree/master/nejdb)**
- * **[Google Go] (https://github.com/mkilling/goejdb)**
+ * **[Google Go](https://github.com/mkilling/goejdb)**
  * **[Ruby](https://github.com/Softmotions/ejdb/blob/master/rbejdb)**
- * **[Pike] (https://github.com/hww3/pike_modules-ejdb)**
-
+ * **[Pike](https://github.com/hww3/pike_modules-ejdb)**
+ * **[Java](https://github.com/Softmotions/ejdb/tree/master/jejdb)**
