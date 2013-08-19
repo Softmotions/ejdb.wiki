@@ -18,24 +18,7 @@ sudo apt-get install libtcejdb9 libtcejdb9-dev libtcejdb9-dbg
 
 **NOTE**
 
-I publish binary `.deb` packages only for Ubuntu **Quantal**. 
-But you can fix it for `raring`:
-
-```
-sudo nano /etc/apt/sources.list.d/adamansky-ejdb-quantal.list
-```
-
-Then replace all `quantal` => `raring`:
-```
-deb http://ppa.launchpad.net/adamansky/ejdb/ubuntu raring main
-deb-src http://ppa.launchpad.net/adamansky/ejdb/ubuntu raring main
-```
-
-then:
-```
-sudo apt-get update 
-sudo apt-get install libtcejdb9-dev
-```
+Debian packages published for ubuntu `raring` and `quantal`. 
 
 ### Your own debian packages
 You can build custom debian packages for your debian based system by invoking 
