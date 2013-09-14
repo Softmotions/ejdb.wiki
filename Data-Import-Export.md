@@ -90,11 +90,11 @@ bson* ejdbcommand(EJDB *jb, bson *cmdbson);
 
 ### Other EJDB bindings
 The following EJDB bindings implement the `ejdbcommand()` API method:
- * **[Lua](https://github.com/Softmotions/ejdb/tree/master/luaejdb)**
- * **[Python](https://github.com/Softmotions/ejdb/tree/master/pyejdb)**
- * **[NodeJS](https://github.com/Softmotions/ejdb/tree/master/node)**
- * **[C#](https://github.com/Softmotions/ejdb/tree/master/nejdb)**
+ * **[Lua](https://github.com/Softmotions/ejdb-lua)**
+ * **[Python](https://github.com/Softmotions/ejdb-python)**
+ * **[NodeJS](https://github.com/Softmotions/ejdb-node)**
+ * **[C#](https://github.com/Softmotions/ejdb-csharp)**
  * **[Google Go](https://github.com/mkilling/goejdb)**
- * **[Ruby](https://github.com/Softmotions/ejdb/blob/master/rbejdb)**
+ * **[Ruby](https://github.com/Softmotions/ejdb-ruby)**
  * **[Pike](https://github.com/hww3/pike_modules-ejdb)**
- * **[Java](https://github.com/Softmotions/ejdb/tree/master/jejdb)**
+ * **[Java](https://github.com/Softmotions/ejdb-java)**
