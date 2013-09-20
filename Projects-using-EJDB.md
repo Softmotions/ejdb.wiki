@@ -11,4 +11,4 @@
 * [Adobe Air Native Extension (ANE) for EJDB] (https://github.com/thejustinwalsh/airejdb)
 * [Pike language binding] (https://github.com/hww3/pike_modules-ejdb)
 * [Google Go language binding] (https://github.com/mkilling/goejdb/)
-
+* [Matlab language binding] (https://github.com/kyamagu/matlab-ejdb)
