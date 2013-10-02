@@ -1,5 +1,6 @@
 ### EJDB C API 
 C library implements the following API methods to import/export database data:
+
 ```C
 /**
  * Exports database collections data to the specified directory.
