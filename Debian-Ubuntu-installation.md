@@ -3,11 +3,12 @@
 **Packages:**
 
 ```
-libtcejdb9 - Embedded JSON Database engine [runtime]
-libtcejdb9-dbg - Embedded JSON Database engine [runtime]
-libtcejdb9-dev - Embedded JSON Database engine [development]
-python3-ejdb - EJDB Python3 binding
-lua51-ejdb - EJDB Lua binding
+C library:
+   ejdb - Embedded JSON Database engine [runtime]
+   ejdb-dbg - Embedded JSON Database engine. The debugging symbols. [debug]
+
+Bindings:
+   lua51-ejdb - Lua binding for EJDB
 ```
 
 **Ubuntu installation:**
@@ -15,20 +16,22 @@ lua51-ejdb - EJDB Lua binding
 ```
 sudo add-apt-repository ppa:adamansky/ejdb
 sudo apt-get update
-sudo apt-get install libtcejdb9 libtcejdb9-dev libtcejdb9-dbg
+sudo apt-get install ejdb
 ```
 
 **NOTE**
 
-Debian packages published for ubuntu `raring` and `quantal`. 
+Debian packages published for ubuntu `utopic`. 
 
 ### Your own debian packages
 You can build custom debian packages for your debian based system by invoking 
 
-```
-make deb-packages
-or
-make deb-source-packages
+```sh
+cd <ejdb source root>
+mkdir ./build
+cd ./build
+cmake -DPACKAGE_DEB=ON -DCMAKE_BUILD_TYPE=Release ..
+make
 ```
 
 ### EJDB CLI
