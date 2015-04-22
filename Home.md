@@ -1,6 +1,1 @@
 * [Main README](https://github.com/Softmotions/ejdb/blob/master/README.md)
-* [EJDB Command line interface](https://github.com/Softmotions/ejdb/wiki/EJDB-Command-line-interface)
-* [Windows installation](https://github.com/Softmotions/ejdb/blob/master/tcejdb/WIN32.md)
-* [Debian/Ubuntu installation](https://github.com/Softmotions/ejdb/wiki/Debian-Ubuntu-installation)
-* [Collection joins](https://github.com/Softmotions/ejdb/wiki/Collection-joins)
-* [Data Import/Export](https://github.com/Softmotions/ejdb/wiki/Data-Import-Export)
